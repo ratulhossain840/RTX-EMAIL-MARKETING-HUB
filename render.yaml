@@ -1,0 +1,19 @@
+# File: render.yaml
+services:
+  - type: web
+    name: rtx-email-marketing-hub
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: ADMIN_EMAIL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: SESSION_SECRET, generateValue: true }
+      - { key: FIREBASE_SERVICE_ACCOUNT, sync: false }
+      - { key: BREVO_API_KEY, sync: false }
+      - { key: SENDER_EMAIL, sync: false }
+      - { key: SENDER_NAME, sync: false }
+      - { key: WEBHOOK_TOKEN, generateValue: true }
