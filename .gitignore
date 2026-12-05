@@ -1,0 +1,9 @@
+# File: .gitignore
+node_modules/
+.env
+*.json.key
+serviceAccount*.json
+*firebase-adminsdk*.json
+data/
+*.log
+*.zip
