@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- File: public/index.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RTX EMAIL MARKETING HUB</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="loginForm" class="card">
+    <img src="/icon.svg" alt="" width="56" height="56">
+    <h1>RTX EMAIL MARKETING HUB</h1>
+    <label>Email<input name="email" type="email" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary">Log in</button>
+  </form>
+</div>
+<div id="shell" hidden>
+  <header><button id="menu" class="btn ghost" aria-label="Menu">☰</button><b>RTX EMAIL HUB</b><button id="theme" class="btn ghost" aria-label="Dark or light mode">◐</button></header>
+  <nav id="nav">
+    <a href="#quick">⚡ Quick Send</a>
+    <a href="#dashboard">📊 Dashboard</a>
+    <a href="#contacts">👥 Contacts</a>
+    <a href="#compose">✉️ New Campaign</a>
+    <a href="#campaigns">📁 Campaigns</a>
+    <a href="#settings">⚙️ Settings</a>
+    <button id="logout" class="btn ghost">⏻ Log out</button>
+  </nav>
+  <main id="view"></main>
+</div>
+<div id="loading" hidden><span></span></div>
+<div id="toasts" aria-live="polite"></div>
+<dialog id="modal"></dialog>
+<script src="/main.js"></script>
+</body>
+  </html>
