@@ -1,0 +1,10 @@
+{
+  "//": "File: package.json",
+  "name": "rtx-email-marketing-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RTX EMAIL MARKETING HUB - permission-based email campaigns with Brevo and Firebase",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test test/app.test.js" },
+  "engines": { "node": ">=20" }
+}
